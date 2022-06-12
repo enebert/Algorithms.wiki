@@ -8,3 +8,5 @@ Welcome to the 2022 Algorithms wiki! I'm going to track my current progress on t
      b. I've started Java Lessons for items that I plan to incorporate into a lesson plan. Sometimes these are the result of explorations that didn't pan out. Everything in this folder is untested, experimental, and may very well not compile or out-right be wrong.
 
      c. Things that I intended to put on the Wiki pages are becoming markdown pages in their respective folders because Wiki pages don't seem to support MathJax.
+
+* 6/12/2022 - Merge Sort works. 
