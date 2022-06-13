@@ -10,3 +10,4 @@ Welcome to the 2022 Algorithms wiki! I'm going to track my current progress on t
      c. Things that I intended to put on the Wiki pages are becoming markdown pages in their respective folders because Wiki pages don't seem to support MathJax.
 
 * 6/12/2022 - Merge Sort works. 
+* 6/13/2022 - Read Chapter 4 of Cormen, et.al. on recursion, finding bounds for recurrence relations, and the Master Theorem.
