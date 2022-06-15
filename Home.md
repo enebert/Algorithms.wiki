@@ -17,7 +17,10 @@ Welcome to the 2022 Algorithms wiki! I'm going to track my current progress on t
      b. Implemented sequential search and binary search.
 
 * 6/14/2022 - 
+
      a. Read Chapter 6 on heaps and heap sort.
+
      b. Read Chapter 7 on Quicksort.
+
      c. Will be  working on an implementation on a randomized quicksort and learning about double-pivot quicksort.
 
