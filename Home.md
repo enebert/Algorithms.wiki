@@ -25,5 +25,5 @@ Welcome to the 2022 Algorithms wiki! I'm going to track my current progress on t
      c. Will be  working on an implementation on a randomized quicksort and learning about double-pivot quicksort.
 
 * 6/17/2022 - Decided to work out the details of heaps and heapsort before doing quicksort.
-* 6/22/2022 - Implementing a heap class and working out the code for a max heap.
+* 6/22/2022 - Implementing a heap class and working out the code for a max heap. Finished this and working on heapsort.
 
