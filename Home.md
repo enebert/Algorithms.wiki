@@ -26,4 +26,7 @@ Welcome to the 2022 Algorithms wiki! I'm going to track my current progress on t
 
 * 6/17/2022 - Decided to work out the details of heaps and heapsort before doing quicksort.
 * 6/22/2022 - Implementing a heap class and working out the code for a max heap. Finished this and working on heapsort.
+* 6/23/2022 - 
+
+    a. Finished heap sort in a Heap class. Should probably have an attribute that states if the structure has been sorted or heapified.
 
