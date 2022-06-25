@@ -29,6 +29,8 @@ Welcome to the 2022 Algorithms wiki! I'm going to track my current progress on t
 * 6/23/2022 - 
 
     a. Finished heap sort in a Heap class. Should probably have an attribute that states if the structure has been sorted or heapified.
+
     b. Implemented quick sort with one pivot. 
+
     c. Will probably be reading about hash tables and related topics next.
 
