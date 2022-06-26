@@ -33,4 +33,11 @@ Welcome to the 2022 Algorithms wiki! I'm going to track my current progress on t
     b. Implemented quick sort with one pivot. 
 
     c. Will probably be reading about hash tables and related topics next.
+* 6/26/2022 - 
+   
+    a. Been testing quick sort implementation.
+ 
+    b. Was using ```return index++;``` but the post-increment means that the increment never gets done as the value is returned first. Changed to ```return ++index;``` to fix.
+
+    c. Reading chapter 11 in Cormen, et.al. and chapter 14 from Sedgewick  on Hash Tables.
 
