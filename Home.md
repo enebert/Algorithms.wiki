@@ -41,3 +41,9 @@ Welcome to the 2022 Algorithms wiki! I'm going to track my current progress on t
 
     c. Reading chapter 11 in Cormen, et.al. and chapter 14 from Sedgewick  on Hash Tables.
 
+* 7/14/2022 - Reading chapter chapter 20 in Cormen, et.al, chapter 5 in Sedgewick on recursion and trees
+
+    a. Breadth-First Search
+    b. Depth-First Search
+    c. Dijkstra's Algorithm
+
