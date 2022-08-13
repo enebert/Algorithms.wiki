@@ -47,3 +47,4 @@ Welcome to the 2022 Algorithms wiki! I'm going to track my current progress on t
     b. Depth-First Search
     c. Dijkstra's Algorithm
 
+* I've stopped working on this for now and am reading algebraic geometry and thinking about some things around computational invariant theory. All of this may very well stop once the school year gets here.
